@@ -1,0 +1,15 @@
+C:\Users\cadma\Documents\dcit318-assignment1-22144606\TriangleTypeIdentifier\bin\Debug\net10.0\TriangleTypeIdentifier.exe
+C:\Users\cadma\Documents\dcit318-assignment1-22144606\TriangleTypeIdentifier\bin\Debug\net10.0\TriangleTypeIdentifier.deps.json
+C:\Users\cadma\Documents\dcit318-assignment1-22144606\TriangleTypeIdentifier\bin\Debug\net10.0\TriangleTypeIdentifier.runtimeconfig.json
+C:\Users\cadma\Documents\dcit318-assignment1-22144606\TriangleTypeIdentifier\bin\Debug\net10.0\TriangleTypeIdentifier.dll
+C:\Users\cadma\Documents\dcit318-assignment1-22144606\TriangleTypeIdentifier\bin\Debug\net10.0\TriangleTypeIdentifier.pdb
+C:\Users\cadma\Documents\dcit318-assignment1-22144606\TriangleTypeIdentifier\obj\Debug\net10.0\TriangleTypeIdentifier.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cadma\Documents\dcit318-assignment1-22144606\TriangleTypeIdentifier\obj\Debug\net10.0\TriangleTypeIdentifier.AssemblyInfoInputs.cache
+C:\Users\cadma\Documents\dcit318-assignment1-22144606\TriangleTypeIdentifier\obj\Debug\net10.0\TriangleTypeIdentifier.AssemblyInfo.cs
+C:\Users\cadma\Documents\dcit318-assignment1-22144606\TriangleTypeIdentifier\obj\Debug\net10.0\TriangleTypeIdentifier.csproj.CoreCompileInputs.cache
+C:\Users\cadma\Documents\dcit318-assignment1-22144606\TriangleTypeIdentifier\obj\Debug\net10.0\TriangleTypeIdentifier.sourcelink.json
+C:\Users\cadma\Documents\dcit318-assignment1-22144606\TriangleTypeIdentifier\obj\Debug\net10.0\TriangleTypeIdentifier.dll
+C:\Users\cadma\Documents\dcit318-assignment1-22144606\TriangleTypeIdentifier\obj\Debug\net10.0\refint\TriangleTypeIdentifier.dll
+C:\Users\cadma\Documents\dcit318-assignment1-22144606\TriangleTypeIdentifier\obj\Debug\net10.0\TriangleTypeIdentifier.pdb
+C:\Users\cadma\Documents\dcit318-assignment1-22144606\TriangleTypeIdentifier\obj\Debug\net10.0\TriangleTypeIdentifier.genruntimeconfig.cache
+C:\Users\cadma\Documents\dcit318-assignment1-22144606\TriangleTypeIdentifier\obj\Debug\net10.0\ref\TriangleTypeIdentifier.dll
